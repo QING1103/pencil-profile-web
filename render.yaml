@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: pencil-profile-web
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/profile
+    autoDeploy: true
